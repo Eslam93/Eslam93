@@ -1,4 +1,4 @@
-<a href="https://eslamhamed.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img alt="Eslam Hamed - Technical Lead and AI Solutions Architect. Production agentic AI, RAG systems and cloud-native platforms on AWS and Azure." src="assets/banner-light.svg" width="100%"></picture></a>
+<a href="https://eslamhamed.com"><img alt="Eslam Hamed - Technical Lead and AI Solutions Architect. Production agentic AI, RAG systems and cloud-native platforms on AWS and Azure." src="assets/banner-dawn.svg" width="100%"></a>
 
 <p align="center">
 <a href="https://eslamhamed.com/hire"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill-available-dark.svg"><img alt="Open to new roles - let's talk" src="assets/pill-available-light.svg"></picture></a>
