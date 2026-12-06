@@ -13,6 +13,8 @@ I've spent 10+ years in software engineering, working across **Python, TypeScrip
 
 I've shipped production AI to enterprise customers, including **Gulf-region government ministries**. I formally led a 5-person cross-functional team through a startup's growth phase, and I ship full-stack products solo. Right now I'm focused on production **agentic AI**, **RAG at scale**, **LLMOps**, and AI-assisted engineering done with real discipline.
 
+In 2026 I was Principal AI Engineer on Adree's agentic SDLC platform, and the forward deployed engineer who took a governed AI data analyst into production at Elm. I now work at Luxoft, a DXC Technology company.
+
 ## Selected work
 
 <table>
@@ -20,12 +22,12 @@ I've shipped production AI to enterprise customers, including **Gulf-region gove
 <td width="33%" valign="top">
 <a href="https://eslamhamed.com/work/verifiable-ai-analyst"><img src="assets/work-verifiable-ai-analyst.png" alt="Verifiable AI analyst case study"></a>
 <p><b><a href="https://eslamhamed.com/work/verifiable-ai-analyst">Verifiable AI analyst</a></b></p>
-<p>Every number carries a receipt. Executives ask in plain language. The model decides what to ask, a deterministic engine does the math, and any claim without a receipt is rejected. Solo build, 2026.</p>
+<p>Every number carries a receipt. Executives ask in plain language. The model decides what to ask, a deterministic engine does the math, and any claim without a receipt is rejected. Solo build for Elm, now in production for selected customers.</p>
 </td>
 <td width="33%" valign="top">
 <a href="https://eslamhamed.com/work/auto-rag-merlinx"><img src="assets/work-auto-rag-merlinx.png" alt="Auto-RAG and MerlinX case study"></a>
 <p><b><a href="https://eslamhamed.com/work/auto-rag-merlinx">Auto-RAG and MerlinX</a></b></p>
-<p>At DXWand: enterprise retrieval in production for 7-10 customers, then the agentic SaaS on top of it. Cut LLM cost per conversation by 73% across 840 agents, proven on a frozen suite at 95% confidence before rollout.</p>
+<p>At DXWand (2019-2026): enterprise retrieval that served 7-10 customers in production, then the agentic SaaS on top of it. Cut LLM cost per conversation by 73% across 840 agents, proven on a frozen suite at 95% confidence before rollout.</p>
 </td>
 <td width="33%" valign="top">
 <a href="https://eslamhamed.com/work/career-rafeeq"><img src="assets/work-career-rafeeq.png" alt="Career Rafeeq case study"></a>
